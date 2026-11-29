@@ -9,6 +9,19 @@
     "geom:bbox":"-73.04655,18.28073,-73.04655,18.28073",
     "geom:latitude":18.28073,
     "geom:longitude":-73.04655,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"3720823",
+    "gn:asciiname":"Gaspard",
+    "gn:country_code":"HT",
+    "gn:dem":232,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13437547,
+    "gn:latitude":18.28073,
+    "gn:longitude":-73.04655,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Gaspard",
+    "gn:timezone":"America/Port-au-Prince",
     "iso:country":"HT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091686629 (Mirago\u00e2ne), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13437547: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13437547"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895030815,
-    "wof:lastmodified":1795735215,
+    "wof:lastmodified":1795932574,
     "wof:name":"Gaspard",
     "wof:parent_id":1091686629,
     "wof:placetype":"locality",
