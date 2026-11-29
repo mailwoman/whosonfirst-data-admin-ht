@@ -9,6 +9,19 @@
     "geom:bbox":"-72.27014,19.68623,-72.27014,19.68623",
     "geom:latitude":19.68623,
     "geom:longitude":-72.27014,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"3731232",
+    "gn:asciiname":"Breda",
+    "gn:country_code":"HT",
+    "gn:dem":6,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13437744,
+    "gn:latitude":19.68623,
+    "gn:longitude":-72.27014,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Br\u00e9da",
+    "gn:timezone":"America/Port-au-Prince",
     "iso:country":"HT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091686325 (l'Acul-du-Nord), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13437744: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13437744"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895030817,
-    "wof:lastmodified":1795735215,
+    "wof:lastmodified":1795932574,
     "wof:name":"Br\u00e9da",
     "wof:parent_id":1091686325,
     "wof:placetype":"locality",

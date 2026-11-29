@@ -9,6 +9,18 @@
     "geom:bbox":"-72.76267,19.01569,-72.76267,19.01569",
     "geom:latitude":19.01569,
     "geom:longitude":-72.76267,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Ravine Neuve",
+    "gn:country_code":"HT",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12465575,
+    "gn:latitude":19.01569,
+    "gn:longitude":-72.76267,
+    "gn:modification_date":"2022-04-20",
+    "gn:name":"Ravine Neuve",
+    "gn:timezone":"America/Port-au-Prince",
     "iso:country":"HT",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091686855 (Saint-Marc), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12465575: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12465575"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895030810,
-    "wof:lastmodified":1795735215,
+    "wof:lastmodified":1795932574,
     "wof:name":"Ravine Neuve",
     "wof:parent_id":1091686855,
     "wof:placetype":"locality",

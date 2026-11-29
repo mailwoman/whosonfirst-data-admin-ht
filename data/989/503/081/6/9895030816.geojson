@@ -9,6 +9,19 @@
     "geom:bbox":"-73.89699,18.47708,-73.89699,18.47708",
     "geom:latitude":18.47708,
     "geom:longitude":-73.89699,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"3727381",
+    "gn:asciiname":"Ti Place",
+    "gn:country_code":"HT",
+    "gn:dem":504,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13437563,
+    "gn:latitude":18.47708,
+    "gn:longitude":-73.89699,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ti Place",
+    "gn:timezone":"America/Port-au-Prince",
     "iso:country":"HT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091686181 (Corail), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13437563: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13437563"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895030816,
-    "wof:lastmodified":1795735215,
+    "wof:lastmodified":1795932574,
     "wof:name":"Ti Place",
     "wof:parent_id":1091686181,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-72.2904,19.40508,-72.2904,19.40508",
     "geom:latitude":19.40508,
     "geom:longitude":-72.2904,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"3717563",
+    "gn:asciiname":"Marche",
+    "gn:country_code":"HT",
+    "gn:dem":506,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13437759,
+    "gn:latitude":19.40508,
+    "gn:longitude":-72.2904,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"March\u00e9",
+    "gn:timezone":"America/Port-au-Prince",
     "iso:country":"HT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091686583 (Marmelade), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13437759: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13437759"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895030818,
-    "wof:lastmodified":1795735215,
+    "wof:lastmodified":1795932574,
     "wof:name":"March\u00e9",
     "wof:parent_id":1091686583,
     "wof:placetype":"locality",
